@@ -32,6 +32,7 @@ set(TRITON_NPU_API_SRCS
   triton_npu/torch_api/npu_triton_fused_qkvzba_split_reshape.cpp
   triton_npu/torch_api/npu_triton_split_rmsnorm_rope.cpp
   triton_npu/torch_api/npu_triton_token_slot_address_translation.cpp
+  triton_npu/torch_api/npu_triton_token_offset_tile_flags.cpp
 )
 
 cc_library(
